@@ -1,37 +1,24 @@
-<p align="center"><img src="./capa.svg" alt="Maicon Batista: sistemas, sites e aplicativos sob medida" width="100%" /></p>
+<p align="center"><img src="./img/capa.svg" alt="Maicon Batista: sistemas, sites e aplicativos sob medida" width="100%" /></p>
 
-Crio sistemas de gestão, sites, aplicativos de celular e robôs de atendimento, do desenho até a publicação.
+<h2 align="center">O que eu faço</h2>
 
-<p align="center"><img src="./linguagens.svg" alt="Linguagens mais usadas: TypeScript, JavaScript, HTML, Liquid, CSS, Python e SQL" width="100%" /></p>
+<p align="center">
+  <img src="./img/sistemas.svg" alt="Sistemas de gestão: cadastro, financeiro, relatórios e painéis" width="49%" />
+  <img src="./img/aplicativos.svg" alt="Aplicativos: Android e iPhone, até sem internet" width="49%" />
+</p>
+<p align="center">
+  <img src="./img/sites.svg" alt="Sites e lojas: institucionais, páginas de venda e Shopify" width="49%" />
+  <img src="./img/robos.svg" alt="Robôs e automação: atendimento e relatórios automáticos" width="49%" />
+</p>
 
-### Linguagens
+<h2 align="center">Linguagens</h2>
 
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" />
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<p align="center"><img src="./img/i1.svg" alt="Flutter, TypeScript, JavaScript, Dart, Python, HTML, CSS, PostgreSQL, Swift, Bash e PowerShell" /></p>
+<p align="center"><img src="./img/linguagens.svg" alt="Principais linguagens: Flutter, TypeScript, JavaScript, Python, HTML, CSS, SQL e Swift" width="100%" /></p>
 
-### Ferramentas
+<h2 align="center">Ferramentas</h2>
 
-<img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img alt="React Native" src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img alt="Expo" src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
-<img alt="Astro" src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" />
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img alt="Prisma" src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-<img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-<img alt="Shopify" src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" />
+<p align="center"><img src="./img/i2.svg" alt="React, Next.js, Astro, Node.js, Express, Prisma, Tailwind, Material UI, Vite, Flask e Markdown" /></p>
+<p align="center"><img src="./img/i3.svg" alt="Vercel, Docker, Nginx, Linux, Git, GitHub, Figma, VS Code, Apple, Android Studio e Supabase" /></p>
 
-### O que eu faço
-
-| | |
-|---|---|
-| **Sistemas de gestão** | Cadastro, financeiro, relatórios e painéis |
-| **Aplicativos** | Android e iPhone, com uso sem internet |
-| **Sites e lojas** | Páginas institucionais, de venda e Shopify |
-| **Automação** | Robôs de atendimento e relatórios automáticos |
-
-<sub>Os projetos são privados. As porcentagens somam o código de todos eles.</sub>
+<p align="center"><sub>Os códigos dos projetos são privados.</sub></p>
